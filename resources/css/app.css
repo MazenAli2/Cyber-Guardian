@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --primary: #0f172a;
+    --secondary: #3b82f6;
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+body {
+    @apply bg-slate-950 text-gray-100 font-sans antialiased;
+}
+
+/* Forms overrides */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+    @apply bg-gray-900 border-gray-700 text-gray-100 focus:border-secondary focus:ring-secondary rounded-md shadow-sm;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-slate-950;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-slate-700 rounded-full border-2 border-slate-950;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-secondary/80;
+}
